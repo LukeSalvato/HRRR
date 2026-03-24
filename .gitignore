@@ -1,0 +1,40 @@
+# -----------------------------
+# R / RStudio
+# -----------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# -----------------------------
+# Credentials / config
+# -----------------------------
+config/credentials.R
+
+# -----------------------------
+# Large raster / data files
+# -----------------------------
+*.tif
+*.tiff
+*.grd
+*.gri
+*.nc
+
+# -----------------------------
+# Temporary / logs
+# -----------------------------
+*.log
+*.tmp
+
+# -----------------------------
+# Data folders (if created later)
+# -----------------------------
+data/
+output/
+HRRR_temp/
+
+# -----------------------------
+# OS files
+# -----------------------------
+Thumbs.db
+desktop.ini
